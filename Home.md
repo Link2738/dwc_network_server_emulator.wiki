@@ -1,1 +1,1 @@
-Go ahead and make links to these codes
+This is where I linked the AR codes go <A HREF="https://github.com/polaris-/dwc_network_server_emulator/wiki/AR-Codes">Here</A>
