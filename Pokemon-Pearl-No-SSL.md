@@ -1,3 +1,6 @@
+###All Pokemon Pearl NO SSl Codes
+
+
 (US)
 520CD848 EE070F90
 E2000630 0000004E
